@@ -1,0 +1,12 @@
+build/
+install/
+log/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+.vscode/
+.idea/
+.DS_Store
