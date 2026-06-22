@@ -1,15 +1,3 @@
-/**
- * F1Tenth MPPI Controller — Curvature-Adaptive Stable Racing Edition (Enhanced Visuals)
- *
- * 설계 고도화 포인트:
- * 1. [시각성 개선] pub_waypoints() 내 스케일을 0.05 -> 0.18로 상향하여 RViz에서 웨이포인트가 굵고 선명하게 보임
- * 2. get_ref() 내 vp 연산을 wps_ 속도 프로파일과 연동하여 코너 진입 시 예측 창(Window) 동적 압축 성공
- * 3. Q_CTE(2.5), Q_YAW(6.0) 가이드 레일을 복원하여 복잡한 코너 구조물 시각성 확보
- * 4. LAMBDA = 12.0 상향으로 엘리트 경로 간의 부드러운 합의(Blending) 유도 -> 조향 털기 제어
- * 5. Q_LOOP_KILL 안티 루핑 및 OpenMP 멀티스레딩 최적화 유지
- * 6. HeadingStabilizer 추가: FTG식 final heading 안정화 로직을 MPPI yaw target에 주입
- */
-
 #include <chrono>
 #include <cmath>
 #include <fstream>
